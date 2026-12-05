@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล: จุฑาภรณ์ ซังเรือง
 รหัสนักศึกษา: 67115998
-ลิงก์ repo: https://github.com/mxxnt25/coe67-332
+ลิงก์ repo: https://github.com/mxxnt25/coe67-332/tree/main/lab03_from
 
 ## Q1 · Requirement → โค้ด
 เลือก AC หนึ่งข้อจาก AC3–AC5 ชี้บรรทัดใน `validators.dart` ที่ทำให้ผ่าน และบอกว่า test ใด (ชื่อ test หรือแถวในตาราง) ตรวจ AC นั้น ถ้า requirement เปลี่ยนเป็น “รหัส 8 หลักพอดี” ต้องแก้ตรงไหน?
