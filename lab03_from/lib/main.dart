@@ -54,6 +54,18 @@ class _RegisterPageState extends State<RegisterPage> {
   //   4. show SnackBar(content: Text('Registered: $name ($id)'))
   //   5. clear the four controllers
   // Then delete the `skip:` in test/register_page_test.dart.
+  void _register() {
+    if (!_formKey.currentState!.validate()) return;
+    final name = _name.text.trim();
+    final id = _id.text.trim();
+    setState(() => _count++);
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text('Registered: $name ($id)')),
+    );
+    for (final c in [_name, _id, _email, _year]) {
+      c.clear();
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -93,8 +105,7 @@ class _RegisterPageState extends State<RegisterPage> {
             ),
             const SizedBox(height: 16),
             FilledButton(
-              // ชั่วคราว: กดแล้วตรวจฟอร์มเพื่อแคป S1 (ขั้น 5 จะเปลี่ยนเป็น _register)
-              onPressed: () => _formKey.currentState!.validate(),
+              onPressed: _register,
               child: const Text('Register'),
             ),
             const SizedBox(height: 16),
