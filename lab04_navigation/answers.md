@@ -4,6 +4,17 @@
 รหัสนักศึกษา: 67115998
 ลิงก์ repo: https://github.com/mxxnt25/coe67-332/tree/lab-04/lab04_navigation
 
+## ตาราง story → หน้าจอ → route
+
+| Story | หน้าจอ | route (ข้อมูลบนลูกศร) |
+|---|---|---|
+| S1 ดูรายการ task ของฉัน | HomeScreen | หน้าแรกของแอป (`MaterialApp(home: HomeScreen())`) |
+| S2 เพิ่ม task | AddScreen | Home → Add: `push` · Add → Home: `pop(Task)` |
+| S3 เปิด task แล้วกด done | DetailScreen | Home → Detail: `push(task)` · Detail → Home: `pop(true)` |
+| S4 กด back แล้วลิสต์ไม่หาย | (ทุกหน้า) | ปุ่ม back = `pop(null)` ลิสต์ยังอยู่ใน State ของ Home |
+
+Home เป็นศูนย์กลาง ทุกลูกศรเริ่มจาก Home
+
 ## Q1 · Story สู่โค้ด
 แต่ละหน้าจอและลูกศร ตอบ story ข้อไหน? เลือกลูกศรหนึ่งเส้นบนแผนผัง แล้วชี้บรรทัด push/pop ที่ตรงกันในโค้ดของคุณ
 
@@ -22,9 +33,9 @@ HomeScreen ตอบ S1 (ดูรายการ task) และเป็นจ
 log ของคุณแสดงลำดับอะไร (วาง log จริง) เพราะอะไร และแอปจริงควรบันทึกอะไรใน `onPause`?
 
 ```
-I/flutter: Detail: initState
-I/flutter: App: paused
-I/flutter: Detail: dispose
+I/flutter (15284): Detail: initState
+I/flutter (15284): App: paused
+I/flutter (15284): Detail: dispose
 ```
 
 `initState` ขึ้นครั้งเดียวตอน push หน้า Detail พอกดปุ่ม Home แอปไปอยู่เบื้องหลัง `onPause` จึงทำงาน กลับเข้าแอปแล้ว Detail ยังอยู่ ไม่ได้สร้างใหม่ พอกด back หน้าถูก pop ออก `dispose` จึงทำงานเป็นอันสุดท้าย
