@@ -158,6 +158,5 @@ void main() {
         ['Detail: initState', 'App: paused', 'Detail: dispose'],
       );
     },
-    skip: true, // TODO(Step 8): enable when Detail logs its lifecycle
   );
 }
