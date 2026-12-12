@@ -53,7 +53,6 @@ void main() {
       expect(find.text('Open'), findsNWidgets(2));
       expect(find.byType(ListTile), findsNWidgets(2));
     },
-    skip: true, // TODO(Step 7): enable when rows show the Open/Done status
   );
 
   testWidgets(
@@ -101,7 +100,6 @@ void main() {
       expect(find.text('Done'), findsOneWidget);
       expect(find.text('Open'), findsNothing);
     },
-    skip: true, // TODO(Step 7): enable when a row opens DetailScreen
   );
 
   testWidgets(
@@ -117,7 +115,6 @@ void main() {
       expect(find.text('Open'), findsOneWidget);
       expect(find.text('Done'), findsNothing);
     },
-    skip: true, // TODO(Step 7): enable when a row opens DetailScreen
   );
 
   testWidgets(
