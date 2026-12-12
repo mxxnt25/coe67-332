@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล: จุฑาภรณ์ ซังเรือง
 รหัสนักศึกษา: 67115998
-ลิงก์ repo: https://github.com/mxxnt25/coe67-332/tree/lab-l4/lab04_navigation
+ลิงก์ repo: https://github.com/mxxnt25/coe67-332/tree/lab-04/lab04_navigation
 
 ## Q1 · Story สู่โค้ด
 แต่ละหน้าจอและลูกศร ตอบ story ข้อไหน? เลือกลูกศรหนึ่งเส้นบนแผนผัง แล้วชี้บรรทัด push/pop ที่ตรงกันในโค้ดของคุณ
