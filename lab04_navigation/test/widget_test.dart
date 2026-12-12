@@ -39,7 +39,6 @@ void main() {
       expect(find.textContaining('Lab L4'), findsOneWidget);
       expect(find.text('Read T4 notes'), findsOneWidget);
     },
-    skip: true, // TODO(Step 3): enable when Home shows the list
   );
 
   testWidgets(
@@ -70,7 +69,6 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(ListTile), findsOneWidget);
     },
-    skip: true, // TODO(Step 5): enable when + opens AddScreen
   );
 
   testWidgets(
@@ -88,7 +86,6 @@ void main() {
       expect(find.byType(ListTile), findsOneWidget);
       expect(find.text('Read T4 notes'), findsOneWidget);
     },
-    skip: true, // TODO(Step 5): enable when + opens AddScreen
   );
 
   testWidgets(
